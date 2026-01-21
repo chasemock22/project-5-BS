@@ -1,0 +1,16 @@
+
+.pagination .page-link {
+    color: #333;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease; 
+}
+.pagination .page-item.active .page-link {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: white;
+}
+.pagination .page-link:hover {
+    background-color: #f8f9fa;
+    color: #28a745;
+    border-color: #28a745;
+}
